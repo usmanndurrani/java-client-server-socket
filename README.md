@@ -44,11 +44,14 @@ The project can be tested on the same computer and can also be configured to wor
 ```text
 java-client-server-socket/
 │
-├── Client.java
-├── Server.java
-├── client_screen.png
-├── desktop.png
+├── net/
+│   ├── Client.java
+│   ├── Server.java
+│   ├── client_screen.png
+│   └── desktop.png
+├── .gitignore
 └── README.md
+```
 🔌 How the System Works
 
 The application creates two separate TCP connections.
